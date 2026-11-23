@@ -60,4 +60,16 @@ written so that nothing you add can break what came before — only extend
 it. That is the whole point of the world: build it for yourself, and let
 it be yours.
 
-— the owner
+## The answers for the first 3 riddle
+
+question = "when did we first meet ?\n"
+answer = "051224"
+
+question = "What's my favourite number? "
+answer = "666"
+
+question = "Where did we meet? "
+choices = "\nChoose your option wisely \t 1.Gym \t 2.Skatepark \t 3. A Random App "
+answer = "3"
+
+made for quinzel 
