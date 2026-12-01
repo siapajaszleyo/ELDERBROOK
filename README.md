@@ -5,6 +5,22 @@ discipline, travel the road, clear dungeons, play minigames, and face the
 final boss — or you do not. There is no forced victory, and no world that
 suddenly becomes peaceful: where power is not taken, a vacuum remains.
 
+## Download
+
+You do not need a compiler to play. Prebuilt copies live in
+[`dist/`](dist):
+
+- **`dist/Elderbrook.apk`** — the game as an installable Android app
+  (Android 7 or newer). Open the file on the phone and allow installing from
+  this source once. It runs offline, needs no permissions, and saves to the
+  app's own storage.
+- **`dist/elderbrook.html`** — the whole game in one self-contained HTML file.
+  Open it in any browser, on any system; it runs offline and keeps its save
+  in the browser. Nothing else to download or install.
+
+Both are the same game as the builds below, with a text field and a Send
+button in place of the terminal's keyboard.
+
 ## Build
 
     make          # builds ./rpg  (classic build)
