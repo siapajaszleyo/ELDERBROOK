@@ -1,0 +1,4 @@
+# dist/ holds a built APK and an HTML file with the wasm binary embedded;
+# treat both as opaque so a checkout never rewrites their bytes.
+dist/Elderbrook.apk binary
+dist/elderbrook.html binary
